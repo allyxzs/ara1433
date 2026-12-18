@@ -1,0 +1,73 @@
+{
+  "thresholds": {
+    "snr_threshold": 12,
+    "drift_max": 2,
+    "min_score": 65
+  },
+  "candidates": [
+    {
+      "name": "SYN-01 hydrogen drift",
+      "freq_mhz": 1420.41,
+      "drift_hz_s": -0.18,
+      "snr": 24,
+      "bandwidth_hz": 3,
+      "repeats": 3
+    },
+    {
+      "name": "SYN-02 narrow repeater",
+      "freq_mhz": 1418.92,
+      "drift_hz_s": -0.42,
+      "snr": 18,
+      "bandwidth_hz": 5,
+      "repeats": 2
+    },
+    {
+      "name": "SYN-03 satellite pass",
+      "freq_mhz": 1575.42,
+      "drift_hz_s": 4.8,
+      "snr": 31,
+      "bandwidth_hz": 800,
+      "repeats": 1
+    },
+    {
+      "name": "SYN-04 radar sweep",
+      "freq_mhz": 1300.0,
+      "drift_hz_s": -6.2,
+      "snr": 27,
+      "bandwidth_hz": 4000,
+      "repeats": 5
+    },
+    {
+      "name": "SYN-05 weak narrowband",
+      "freq_mhz": 1421.7,
+      "drift_hz_s": -0.09,
+      "snr": 9,
+      "bandwidth_hz": 4,
+      "repeats": 1
+    },
+    {
+      "name": "SYN-06 broadband burst",
+      "freq_mhz": 1450.3,
+      "drift_hz_s": 0.02,
+      "snr": 15,
+      "bandwidth_hz": 250000,
+      "repeats": 1
+    },
+    {
+      "name": "SYN-07 mains harmonic",
+      "freq_mhz": 1200.05,
+      "drift_hz_s": 0.0,
+      "snr": 22,
+      "bandwidth_hz": 60,
+      "repeats": 8
+    },
+    {
+      "name": "SYN-08 quiet drifter",
+      "freq_mhz": 1665.4,
+      "drift_hz_s": -0.31,
+      "snr": 13,
+      "bandwidth_hz": 7,
+      "repeats": 2
+    }
+  ]
+}
